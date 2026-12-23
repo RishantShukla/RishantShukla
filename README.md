@@ -19,11 +19,48 @@ I'm a DevOps & Cloud Engineer based in India. I work with Kubernetes, AWS and Te
 | **Linux and scripting** | Ubuntu, Red Hat, CentOS, Bash, Python, PowerShell, Git |
 | **Web and databases** | JavaScript, React, Tailwind CSS, SQL |
 
-## Case studies
+## Projects
 
-- [AWS multi-account organization and SSO](https://www.rishantshukla.tech/documents/AWS_MultiAccount_SSO_Case_Study.pdf): separate Dev, UAT and Prod accounts, with single sign-on through Entra
-- [ShopfloorGPT on AKS](https://www.rishantshukla.tech/documents/ShopfloorGPT_Deployment_Case_Study.pdf): deployment with Terraform and GitLab CI/CD
-- [Kubeadm to Kubespray migration](https://www.rishantshukla.tech/documents/Kubeadm_to_Kubespray_Migration_Case_Study.pdf): shell scripts replaced with Ansible automation
+### AWS multi-account organization and SSO
+
+Moved an organization from one shared AWS account to separate Dev, UAT and Prod accounts, and set up single sign-on with Microsoft Entra ID.
+
+- Migrated EC2, RDS and S3 workloads with zero downtime
+- Cut manual access management by 80% and improved cost visibility by 40%
+- **Tools:** AWS Organizations, IAM Identity Center, Entra ID, Service Control Policies
+- [Read the case study](https://www.rishantshukla.tech/documents/AWS_MultiAccount_SSO_Case_Study.pdf)
+
+### ShopfloorGPT on Azure Kubernetes Service
+
+Replaced a manual deployment with infrastructure as code and an automated release pipeline.
+
+- Cut environment setup time by 70% and manual release work by 80%
+- Lowered AKS compute costs by 30%
+- **Tools:** AKS, Terraform, GitLab CI/CD
+- [Read the case study](https://www.rishantshukla.tech/documents/ShopfloorGPT_Deployment_Case_Study.pdf)
+
+### Kubeadm to Kubespray migration
+
+Moved a kubeadm-based Kubernetes cluster to Kubespray, so provisioning, scaling and upgrades run from Ansible instead of shell scripts.
+
+- Cut configuration work by 70%
+- Split the deployment code into Ansible roles that can be reused across clusters
+- **Tools:** Kubernetes, Kubespray, Ansible
+- [Read the case study](https://www.rishantshukla.tech/documents/Kubeadm_to_Kubespray_Migration_Case_Study.pdf) or [follow my step-by-step guide](https://blog.rishantshukla.tech/kubeadm-to-kubespray/)
+
+### Terminal-style portfolio
+
+My portfolio site works like a terminal, with a command palette, themes, tabs and split panes. It has no framework and no build step.
+
+- **Tools:** HTML, CSS, JavaScript, Vercel
+- [Try it](https://www.rishantshukla.tech/)
+
+### Other work
+
+- GitOps deployments to Kubernetes with Argo CD, using the app-of-apps pattern
+- Moving manually run infrastructure to Terraform
+- Monitoring and alerting with Prometheus, Grafana, Loki and Fluent Bit
+- Jenkins pipelines for builds, tests, security scans and Kubernetes deployments
 
 ## Open source
 
