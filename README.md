@@ -21,39 +21,64 @@ I'm a DevOps & Cloud Engineer based in India. I work with Kubernetes, AWS and Te
 
 ## Projects
 
-### ☁️ AWS multi-account organization and SSO
+<table>
+<tr>
+<td width="50%" valign="top">
 
-Moved an organization from one shared AWS account to separate Dev, UAT and Prod accounts, and set up single sign-on with Microsoft Entra ID.
+<img src="images/aws-sso.svg" alt="Entra ID signs users in through IAM Identity Center to separate Dev, UAT and Prod accounts" width="100%">
 
-- Migrated EC2, RDS and S3 workloads with zero downtime
-- Cut manual access management by 80% and improved cost visibility by 40%
-- **Tools:** AWS Organizations, IAM Identity Center, Entra ID, Service Control Policies
-- [Read the case study](https://www.rishantshukla.tech/documents/AWS_MultiAccount_SSO_Case_Study.pdf)
+### ☁️ AWS multi-account setup and SSO
 
-### 🤖 ShopfloorGPT on Azure Kubernetes Service
+Moved an organization from one shared AWS account to separate Dev, UAT and Prod accounts, with zero downtime. Cut manual access management by 80% and improved cost visibility by 40%.
 
-Replaced a manual deployment with infrastructure as code and an automated release pipeline.
+**Tools:** AWS Organizations, IAM Identity Center, Entra ID
 
-- Cut environment setup time by 70% and manual release work by 80%
-- Lowered AKS compute costs by 30%
-- **Tools:** AKS, Terraform, GitLab CI/CD
-- [Read the case study](https://www.rishantshukla.tech/documents/ShopfloorGPT_Deployment_Case_Study.pdf)
+[Read the case study](https://www.rishantshukla.tech/documents/AWS_MultiAccount_SSO_Case_Study.pdf)
+
+</td>
+<td width="50%" valign="top">
+
+<img src="images/aks.svg" alt="Terraform builds the AKS cluster and GitLab CI/CD releases the app to it" width="100%">
+
+### 🤖 ShopfloorGPT on Azure Kubernetes
+
+Replaced a manual deployment with an automated one. Cut environment setup time by 70%, manual release work by 80% and AKS compute costs by 30%.
+
+**Tools:** AKS, Terraform, GitLab CI/CD
+
+[Read the case study](https://www.rishantshukla.tech/documents/ShopfloorGPT_Deployment_Case_Study.pdf)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<img src="images/kubespray.svg" alt="Shell scripts and kubeadm replaced by Kubespray and Ansible for setup, scaling and upgrades" width="100%">
 
 ### 🔄 Kubeadm to Kubespray migration
 
-Moved a kubeadm-based Kubernetes cluster to Kubespray, so provisioning, scaling and upgrades run from Ansible instead of shell scripts.
+Moved a Kubernetes cluster from shell scripts to Ansible, with roles that can be reused across clusters. Cut configuration work by 70%.
 
-- Cut configuration work by 70%
-- Split the deployment code into Ansible roles that can be reused across clusters
-- **Tools:** Kubernetes, Kubespray, Ansible
-- [Read the case study](https://www.rishantshukla.tech/documents/Kubeadm_to_Kubespray_Migration_Case_Study.pdf) or [follow my step-by-step guide](https://blog.rishantshukla.tech/kubeadm-to-kubespray/)
+**Tools:** Kubernetes, Kubespray, Ansible
+
+[Read the case study](https://www.rishantshukla.tech/documents/Kubeadm_to_Kubespray_Migration_Case_Study.pdf) · [Follow my guide](https://blog.rishantshukla.tech/kubeadm-to-kubespray/)
+
+</td>
+<td width="50%" valign="top">
+
+<img src="images/portfolio.png" alt="Terminal window introducing Rishant Shukla, DevOps and Cloud Engineer" width="100%">
 
 ### 💻 Terminal-style portfolio
 
-My portfolio site works like a terminal, with a command palette, themes, tabs and split panes. It has no framework and no build step.
+My portfolio works like a terminal, with a command palette, themes, tabs and split panes. It has no framework and no build step.
 
-- **Tools:** HTML, CSS, JavaScript, Vercel
-- [Try it](https://www.rishantshukla.tech/)
+**Tools:** HTML, CSS, JavaScript, Vercel
+
+[Try it](https://www.rishantshukla.tech/)
+
+</td>
+</tr>
+</table>
 
 ### 🛠️ Other work
 
