@@ -2,7 +2,7 @@
 
 I'm a DevOps & Cloud Engineer based in India. I work with Kubernetes, AWS and Terraform, and I like replacing manual steps with automation.
 
-[Portfolio](https://www.rishantshukla.tech/) · [Blog](https://blog.rishantshukla.tech/) · [LinkedIn](https://www.linkedin.com/in/rishantshukla/) · [Email](mailto:rishantshukla2002@gmail.com)
+[Portfolio](https://www.rishantshukla.tech/) · [Blog](https://blog.rishantshukla.tech/) · [itch.io](https://rishantshukla.itch.io/) · [LinkedIn](https://www.linkedin.com/in/rishantshukla/) · [Email](mailto:rishantshukla2002@gmail.com)
 
 ![AWS, Azure, Kubernetes, Docker, Terraform, Ansible, Jenkins, GitHub Actions, GitLab, Prometheus, Grafana, Linux, Python and Bash](https://skillicons.dev/icons?i=aws,azure,kubernetes,docker,terraform,ansible,jenkins,githubactions,gitlab,prometheus,grafana,linux,python,bash&perline=14)
 
@@ -86,6 +86,41 @@ My portfolio works like a terminal, with a command palette, themes, tabs and spl
 - Moving manually run infrastructure to Terraform
 - Monitoring and alerting with Prometheus, Grafana, Loki and Fluent Bit
 - Jenkins pipelines for builds, tests, security scans and Kubernetes deployments
+
+## Games
+
+Free browser games, playable on phone and desktop. Both are on [my itch.io page](https://rishantshukla.itch.io/).
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://rishantshukla.itch.io/mithai-rush"><img src="images/mithai-rush.jpg" alt="Mithai Rush cover with Indian sweets" width="100%"></a>
+
+### 🍬 Mithai Rush
+
+Drop Indian sweets, merge them into a giant laddu and serve hungry customers. It has easy and hard modes and a daily challenge.
+
+**Tools:** JavaScript, HTML Canvas
+
+[Play it](https://rishantshukla.itch.io/mithai-rush)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://rishantshukla.itch.io/desi-rush"><img src="images/desi-rush.jpg" alt="Desi Rush cover with a car chase" width="100%"></a>
+
+### 🏎️ Desi Rush
+
+Race, drift and outrun the police on an open 3D island, in anything from a tuk-tuk to a supercar. It has 12 races on 6 circuits.
+
+**Tools:** JavaScript, Three.js
+
+[Play it](https://rishantshukla.itch.io/desi-rush)
+
+</td>
+</tr>
+</table>
 
 ## Open source
 
