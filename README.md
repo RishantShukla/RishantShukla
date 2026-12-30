@@ -87,34 +87,48 @@ My portfolio works like a terminal, with a command palette, themes, tabs and spl
 - Monitoring and alerting with Prometheus, Grafana, Loki and Fluent Bit
 - Jenkins pipelines for builds, tests, security scans and Kubernetes deployments
 
+## Open source
+
+- **Fluent Bit**, website fixes: [#45](https://github.com/fluent/fluent-bit-website/pull/45) · [#47](https://github.com/fluent/fluent-bit-website/pull/47) · [#49](https://github.com/fluent/fluent-bit-website/pull/49)
+- **Renovate**, AWS ECR and CodeArtifact docs: [#49300](https://github.com/renovatebot/renovate/pull/49300)
+- **Backstage**, Kafka plugin: [#13150](https://github.com/backstage/community-plugins/pull/13150)
+- **Freelens**, Kubernetes testing: [#1032](https://github.com/freelensapp/freelens/issues/1032)
+
 ## Games
 
-Free browser games, playable on phone and desktop. Both are on [my itch.io page](https://rishantshukla.itch.io/).
+I make games for fun in my free time. They are free, built with JavaScript and Three.js, and run in the browser on phone and desktop.
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-<a href="https://rishantshukla.itch.io/mithai-rush"><img src="images/mithai-rush.jpg" alt="Mithai Rush cover with Indian sweets" width="100%"></a>
+<a href="https://rishantshukla.itch.io/moto-thunder"><img src="images/bharat-moto.jpg" alt="Bharat Moto cover with racing motorbikes" width="100%"></a>
 
-### 🍬 Mithai Rush
+### 🏍️ Bharat Moto
 
-Drop Indian sweets, merge them into a giant laddu and serve hungry customers. It has easy and hard modes and a daily challenge.
+Race motorbikes on 9 road tracks across India, in sun, rain, fog and snow.
 
-**Tools:** JavaScript, HTML Canvas
-
-[Play it](https://rishantshukla.itch.io/mithai-rush)
+[Play it](https://rishantshukla.itch.io/moto-thunder)
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
+
+<a href="https://rishantshukla.itch.io/pahadi-post"><img src="images/pahadi-post.jpg" alt="Pahadi Post cover with a post van in the Himalayas" width="100%"></a>
+
+### 📮 Pahadi Post
+
+Deliver letters and fragile parcels over the hairpin roads of a Himalayan valley.
+
+[Play it](https://rishantshukla.itch.io/pahadi-post)
+
+</td>
+<td width="33%" valign="top">
 
 <a href="https://rishantshukla.itch.io/desi-rush"><img src="images/desi-rush.jpg" alt="Desi Rush cover with a car chase" width="100%"></a>
 
 ### 🏎️ Desi Rush
 
-Race, drift and outrun the police on an open 3D island, in anything from a tuk-tuk to a supercar. It has 12 races on 6 circuits.
-
-**Tools:** JavaScript, Three.js
+Race, drift and outrun the police on an open 3D island with 13 vehicles.
 
 [Play it](https://rishantshukla.itch.io/desi-rush)
 
@@ -122,9 +136,7 @@ Race, drift and outrun the police on an open 3D island, in anything from a tuk-t
 </tr>
 </table>
 
-## Open source
-
-- [Freelens #1032](https://github.com/freelensapp/freelens/issues/1032): tested terminal context switching across two Kubernetes clusters and confirmed it works in v2.2.0
+**[And many more on my itch.io page →](https://rishantshukla.itch.io/)**
 
 ## Certifications
 
